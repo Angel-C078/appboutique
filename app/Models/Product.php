@@ -20,7 +20,7 @@ class Product extends Model
         'category_id'      
     ];
 
-     public function categories():BelongsTo{
+     public function category():BelongsTo{
         return $this->belongsTo(Category::class);
     } 
 }
