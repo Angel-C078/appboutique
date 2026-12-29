@@ -56,9 +56,5 @@ class AdminPanelProvider extends PanelProvider
                 Authenticate::class,
             ]);
     }
-    public function canAccessPanel(
-        \Filament\Panel $panel
-    ):bool{
-        return$this->is_admin===true;
-    }
 }
+
